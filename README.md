@@ -1,4 +1,14 @@
-## Hi there 👋
+## 👋 Hi, I'm Nour ElDeen Shalaby 
+🎯 **Mechatronics & Robotics Engineer**  
+---
+
+## 🚀 About Me  
+My foundations in programming, electronics, mechanical, and hardware design were built through years of participation in regional robotics and programming competitions, along with building personal projects. These skills are being reinforced through my undergraduate studies at **Alexandria University – Faculty of Engineering** (Mechatronics & Robotics).
+
+---
+## 📫 Connect with Me  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue)](https://www.linkedin.com/in/noureldeen-shalaby/)  
+[![Email](https://img.shields.io/badge/Email-noureldinaymanshalaby%40gmail.com-red)](mailto:noureldinaymanshalaby@gmail.com)  
 
 <!--
 **ElectronicLED/ElectronicLED** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
