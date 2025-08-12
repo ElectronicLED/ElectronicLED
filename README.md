@@ -1,9 +1,8 @@
-## 👋 Hi, I'm Nour ElDeen Shalaby 
-🎯 **Mechatronics & Robotics Engineer**  
+## 👋 Hi, there
 ---
 
 ## 🚀 About Me  
-My foundations in programming, electronics, mechanical, and hardware design were built through years of participation in regional robotics and programming competitions, along with building personal projects. These skills are being reinforced through my undergraduate studies at **Alexandria University – Faculty of Engineering** (Mechatronics & Robotics).
+I'm a Mechatronics and Robotics Engineer whose foundations in programming, electronics, mechanical design, and hardware design were built through years of participation in regional robotics and programming competitions, as well as building personal projects. Currently studying what I love at **Alexandria University – Faculty of Engineering**.
 
 ---
 ## 📫 Connect with Me  
